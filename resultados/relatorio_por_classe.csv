@@ -1,0 +1,7 @@
+Algoritmo,Classe,Precisão,Recall,F1-Score,Suporte
+Árvore de Decisão,Vitória do 2º Pokémon,94.9,93.67,94.28,5280
+Árvore de Decisão,Vitória do 1º Pokémon,93.02,94.36,93.69,4720
+Naive Bayes,Vitória do 2º Pokémon,80.22,81.21,80.72,5280
+Naive Bayes,Vitória do 1º Pokémon,78.69,77.61,78.14,4720
+Regressão Logística,Vitória do 2º Pokémon,88.7,90.11,89.4,5280
+Regressão Logística,Vitória do 1º Pokémon,88.74,87.16,87.94,4720

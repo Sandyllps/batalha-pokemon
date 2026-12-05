@@ -1,0 +1,4 @@
+Algoritmo,Acurácia,Precisão,Recall,F1-Score,AUC-ROC
+Árvore de Decisão,94.0,93.02,94.36,93.69,96.26
+Naive Bayes,79.51,78.69,77.61,78.14,87.09
+Regressão Logística,88.72,88.74,87.16,87.94,92.53
