@@ -1,4 +1,4 @@
 Algoritmo,VN,FP,FN,VP
-Árvore de Decisão,4946,334,266,4454
-Naive Bayes,4288,992,1057,3663
-Regressão Logística,4758,522,606,4114
+Árvore de Decisão,4692,384,221,4314
+Naive Bayes,4093,983,923,3612
+Regressão Logística,4564,512,520,4015
