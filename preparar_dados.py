@@ -12,7 +12,7 @@ from pathlib import Path
 
 import pandas as pd
 
-# Caminhos relativos à pasta do projeto (funcionam em qualquer computador)
+# Caminhos relativos à pasta do projeto
 PASTA_PROJETO = Path(__file__).resolve().parent
 PASTA_DADOS = PASTA_PROJETO / "dados"
 ARQUIVO_POKEMON = PASTA_DADOS / "pokemon.csv"
@@ -53,7 +53,7 @@ def analise_exploratoria(pokemon, combates):
         print(tabela.isna().sum())
         print(f"\nLinhas totalmente duplicadas: {tabela.duplicated().sum()}")
 
-    # Pokémon sem nome (não pode aparecer na interface)
+    # Pokémon sem nome, não pode aparecer na interface
     sem_nome = pokemon[pokemon["Name"].isna()]
     print(f"\nPokémon sem nome: {len(sem_nome)} -> IDs {sem_nome['#'].tolist()}")
     print("Observação: 'Type 2' vazio é normal (Pokémon com apenas um tipo).")
@@ -135,17 +135,17 @@ def montar_base_modelo(pokemon, combates):
     """
     atributos = pokemon[["#"] + ATRIBUTOS]
 
-    # Atributos do primeiro Pokémon (prefixo P1_)
+    # Atributos do primeiro Pokémon
     p1 = atributos.rename(columns={"#": "First_pokemon",
                                    **{a: f"P1_{a}" for a in ATRIBUTOS}})
-    # Atributos do segundo Pokémon (prefixo P2_)
+    # Atributos do segundo Pokémon
     p2 = atributos.rename(columns={"#": "Second_pokemon",
                                    **{a: f"P2_{a}" for a in ATRIBUTOS}})
 
     base = combates.merge(p1, on="First_pokemon", how="left")
     base = base.merge(p2, on="Second_pokemon", how="left")
 
-    # Variável-alvo: 1 se o vencedor for o primeiro Pokémon, 0 se for o segundo
+    # 1 se o vencedor for o primeiro Pokémon, 0 se for o segundo
     base["alvo"] = (base["Winner"] == base["First_pokemon"]).astype(int)
 
     X = base[COLUNAS_ENTRADA]          # nomes, IDs e Winner ficam de fora
