@@ -29,17 +29,16 @@ ARQUIVOS_MODELOS = {
 CORES = {"Árvore de Decisão": "#D9483B", "Naive Bayes": "#3B6FB6",
          "Regressão Logística": "#E0A21B"}
 
-# 12 Pokémon em destaque (nomes exatamente como aparecem no CSV)
+# 12 Pokémon em destaque, com nomes exatamente como aparecem no CSV
 DESTAQUES = ["Pikachu", "Charizard", "Bulbasaur", "Squirtle", "Gengar", "Mewtwo",
              "Eevee", "Gyarados", "Snorlax", "Lucario", "Dragonite", "Arcanine"]
 
-# Endereço das imagens (artes oficiais hospedadas no projeto público PokeAPI)
+# Endereço das imagens
 URL_IMAGEM = ("https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/"
               "pokemon/other/official-artwork/{}.png")
 
 st.set_page_config(page_title="Batalha Pokémon", page_icon="⚡", layout="centered")
 
-# CSS simples: cartões claros, bordas suaves e botão principal destacado
 st.markdown("""
 <style>
 .block-container {max-width: 900px; padding-top: 2rem;}
