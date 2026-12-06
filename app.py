@@ -136,7 +136,7 @@ st.markdown('<div class="subtitulo">Sistema Inteligente de Previsão de Vencedor
             unsafe_allow_html=True)
 st.write("Escolha dois Pokémon. O sistema busca os seis atributos de cada um "
          "(HP, Ataque, Defesa, Ataque Especial, Defesa Especial e Velocidade) na base "
-         "`pokemon.csv` e envia esses dados a três modelos de aprendizado de máquina, "
+         "`pokemon.csv` e envia esses dados a três modelos de aprendizado de máquina: Árvore de Decisão, Naive Bayes e Regressão Logística, "
          "que fazem previsões independentes sobre o vencedor.")
 
 # Valores iniciais dos campos de seleção
